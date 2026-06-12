@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – Premier Auto</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9881;</span>
+        Premier<span>Auto</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="inventory-header">
+    <div class="container">
+      <h1>Get In Touch</h1>
+      <p style="opacity:0.8; margin-top:8px;">We'd love to hear from you</p>
+    </div>
+  </div>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-form">
+          <h2>Send Us a Message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required>
+              <div class="error">Please enter your full name</div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" required>
+              <div class="error">Please enter a valid email address</div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone">
+              <div class="error">Please enter a valid phone number</div>
+            </div>
+            <div class="form-group">
+              <label for="car-interest">Car of Interest</label>
+              <select id="car-interest">
+                <option value="">Select a vehicle (optional)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" required></textarea>
+              <div class="error">Please enter your message</div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+          </form>
+          <div id="form-success" style="display:none;text-align:center;padding:40px 20px;">
+            <div style="font-size:3rem;margin-bottom:12px;">&#10003;</div>
+            <h3 style="color:var(--primary);">Message Sent!</h3>
+            <p style="color:var(--text-light);">We'll get back to you within 24 hours.</p>
+            <button class="btn btn-outline" style="margin-top:16px;" onclick="location.reload()">Send Another</button>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>&#128205; Visit Us</h3>
+            <p>123 Performance Drive<br>Beverly Hills, CA 90210</p>
+          </div>
+          <div class="contact-info-card">
+            <h3>&#128222; Call Us</h3>
+            <p>(310) 555-0199<br>Mon–Fri: 9am–8pm<br>Sat: 10am–6pm</p>
+          </div>
+          <div class="contact-info-card">
+            <h3>&#9993; Email</h3>
+            <p>info@premierauto.com<br>sales@premierauto.com</p>
+          </div>
+          <div class="contact-info-card">
+            <h3>&#128161; Hours</h3>
+            <p>Monday–Friday: 9:00 AM – 8:00 PM<br>Saturday: 10:00 AM – 6:00 PM<br>Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Premier<span style="color:var(--accent);">Auto</span></h3>
+          <p>Premium luxury and performance vehicles. Expertly sourced, meticulously maintained, and delivered with exceptional service.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="inventory.html">Inventory</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>123 Performance Drive<br>Beverly Hills, CA 90210</p>
+          <p>(310) 555-0199</p>
+          <p>info@premierauto.com</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon–Fri: 9am – 8pm</p>
+          <p>Saturday: 10am – 6pm</p>
+          <p>Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Premier Auto. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

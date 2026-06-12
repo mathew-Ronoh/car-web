@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premier Auto – Luxury Dealership</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9881;</span>
+        Premier<span>Auto</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Find Your <span>Perfect Drive</span></h1>
+      <p>Curated luxury and performance vehicles. Every car in our inventory is hand-selected and meticulously inspected to ensure the highest standards of quality.</p>
+      <div class="hero-buttons">
+        <a href="inventory.html" class="btn btn-primary">Browse Inventory</a>
+        <a href="contact.html" class="btn btn-outline" style="background:rgba(255,255,255,0.15); color:#fff; border-color:rgba(255,255,255,0.4);">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-section" style="padding-top: 40px;">
+    <div class="container">
+      <h2 class="section-title">Featured Vehicles</h2>
+      <p class="section-subtitle">Hand-picked selections from our latest arrivals</p>
+      <div class="car-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="featured-section" style="padding-top: 0;">
+    <div class="container" style="text-align:center;">
+      <a href="inventory.html" class="btn btn-primary">View Full Inventory &rarr;</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Premier<span style="color:var(--accent);">Auto</span></h3>
+          <p>Premium luxury and performance vehicles. Expertly sourced, meticulously maintained, and delivered with exceptional service.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="inventory.html">Inventory</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>123 Performance Drive<br>Beverly Hills, CA 90210</p>
+          <p>(310) 555-0199</p>
+          <p>info@premierauto.com</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon–Fri: 9am – 8pm</p>
+          <p>Saturday: 10am – 6pm</p>
+          <p>Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Premier Auto. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/inventory.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const featured = cars.filter(c => c.featured);
+      const grid = document.getElementById('featured-grid');
+      renderCars(featured, grid);
+
+      // Hamburger toggle
+      document.getElementById('hamburger').addEventListener('click', function() {
+        document.getElementById('nav').classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
